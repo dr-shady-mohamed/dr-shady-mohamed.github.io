@@ -369,12 +369,16 @@ const SiteData = {
       {
         id: "pub-inpress-1",
         authors: "El-Tantawi, H. T. I., & Abd El-Aziz, S. M.",
-        year: "in press / قيد النشر",
+        authorsAr: "الطنطاوي، هيثم طاهر إبراهيم، وعبد العزيز، شادي محمد",
+        year: "in press",
+        yearAr: "قيد النشر",
         title: "Customer satisfaction in digital marketing: An empirical study on Generation Alpha customers of Jumia",
         titleAr: "رضا العملاء في التسويق الرقمي: دراسة تطبيقية على عملاء جيل ألفا بشركة جوميا",
-        journal: "Egyptian Journal of Commercial Studies, Mansoura University (المجلة المصرية للدراسات التجارية، جامعة المنصورة)",
+        journal: "Egyptian Journal of Commercial Studies, Mansoura University",
+        journalAr: "المجلة المصرية للدراسات التجارية، جامعة المنصورة",
         status: { ar: "بحث مقبول للنشر (قيد النشر)", en: "Accepted for Publication (In Press)" },
-        apaCitation: "El-Tantawi, H. T. I., & Abd El-Aziz, S. M. (in press). Customer satisfaction in digital marketing: An empirical study on Generation Alpha customers of Jumia. Egyptian Journal of Commercial Studies, Mansoura University."
+        apaCitation: "El-Tantawi, H. T. I., & Abd El-Aziz, S. M. (in press). Customer satisfaction in digital marketing: An empirical study on Generation Alpha customers of Jumia. Egyptian Journal of Commercial Studies, Mansoura University.",
+        apaCitationAr: "الطنطاوي، هيثم طاهر إبراهيم، وعبد العزيز، شادي محمد. (قيد النشر). رضا العملاء في التسويق الرقمي: دراسة تطبيقية على عملاء جيل ألفا بشركة جوميا. المجلة المصرية للدراسات التجارية، جامعة المنصورة."
       }
     ],
     journalArticles: [
@@ -385,9 +389,11 @@ const SiteData = {
         year: "2023",
         title: "A proposed framework for the relationship between technology characteristics, task–technology fit, Internet of Things technology adoption and internal sales performance: An applied study",
         titleAr: "إطار مقترح للعلاقة بين خصائص التكنولوجيا وملاءمة تكنولوجيا المهام وتبني تكنولوجيا إنترنت الأشياء وأداء المبيعات الداخلية: دراسة تطبيقية",
-        journal: "Egyptian Journal of Commercial Studies (المجلة المصرية للدراسات التجارية)",
+        journal: "Egyptian Journal of Commercial Studies",
+        journalAr: "المجلة المصرية للدراسات التجارية",
         volume: "47(2), 1–29",
-        apaCitation: "Abdel-Kader, A. M., Dakrory, M. I., & Ibrahim, S. M. A. (2023). A proposed framework for the relationship between technology characteristics, task–technology fit, Internet of Things technology adoption and internal sales performance: An applied study. Egyptian Journal of Commercial Studies, 47(2), 1–29."
+        apaCitation: "Abdel-Kader, A. M., Dakrory, M. I., & Ibrahim, S. M. A. (2023). A proposed framework for the relationship between technology characteristics, task–technology fit, Internet of Things technology adoption and internal sales performance: An applied study. Egyptian Journal of Commercial Studies, 47(2), 1–29.",
+        apaCitationAr: "عبد القادر، عبد القادر محمد، ودكروري، منى إبراهيم، وإبراهيم، شادي محمد عبد العزيز. (2023). إطار مقترح للعلاقة بين خصائص التكنولوجيا وملاءمة تكنولوجيا المهام وتبني تكنولوجيا إنترنت الأشياء وأداء المبيعات الداخلية: دراسة تطبيقية. المجلة المصرية للدراسات التجارية، 47(2)، 1–29."
       },
       {
         id: "pub-journal-2022",
@@ -396,9 +402,11 @@ const SiteData = {
         year: "2022",
         title: "A proposed framework for the relationship between compatibility, image, Internet of Things technology adoption and internal sales performance: An applied study",
         titleAr: "إطار مقترح للعلاقة بين التوافق والصورة الذهنية وتبني تكنولوجيا إنترنت الأشياء وأداء المبيعات الداخلية: دراسة تطبيقية",
-        journal: "Egyptian Journal of Commercial Studies (المجلة المصرية للدراسات التجارية)",
+        journal: "Egyptian Journal of Commercial Studies",
+        journalAr: "المجلة المصرية للدراسات التجارية",
         volume: "46(4), 1–37",
-        apaCitation: "Abdel-Kader, A. M., Dakrory, M. I., & Ibrahim, S. M. A. (2022). A proposed framework for the relationship between compatibility, image, Internet of Things technology adoption and internal sales performance: An applied study. Egyptian Journal of Commercial Studies, 46(4), 1–37."
+        apaCitation: "Abdel-Kader, A. M., Dakrory, M. I., & Ibrahim, S. M. A. (2022). A proposed framework for the relationship between compatibility, image, Internet of Things technology adoption and internal sales performance: An applied study. Egyptian Journal of Commercial Studies, 46(4), 1–37.",
+        apaCitationAr: "عبد القادر، عبد القادر محمد، ودكروري، منى إبراهيم، وإبراهيم، شادي محمد عبد العزيز. (2022). إطار مقترح للعلاقة بين التوافق والصورة الذهنية وتبني تكنولوجيا إنترنت الأشياء وأداء المبيعات الداخلية: دراسة تطبيقية. المجلة المصرية للدراسات التجارية، 46(4)، 1–37."
       },
       {
         id: "pub-journal-2017",
@@ -407,20 +415,24 @@ const SiteData = {
         year: "2017",
         title: "The relationship between sensory marketing and customer buying behavior: Evidence from international fast-food restaurant customers in Dakahlia Governorate",
         titleAr: "العلاقة بين التسويق الحسي والسلوك الشرائي للعميل بالتطبيق على عملاء مطاعم الوجبات السريعة العالمية بمحافظة الدقهلية",
-        journal: "Egyptian Journal of Commercial Studies (المجلة المصرية للدراسات التجارية)",
+        journal: "Egyptian Journal of Commercial Studies",
+        journalAr: "المجلة المصرية للدراسات التجارية",
         volume: "41(3), 161–197",
-        apaCitation: "El-Mashad, S. E., El-Shabrawy, A. A., El-Iraqi, R. A., Ibrahim, S. M. A., & El-Shenawy, M. S. (2017). The relationship between sensory marketing and customer buying behavior: Evidence from international fast-food restaurant customers in Dakahlia Governorate. Egyptian Journal of Commercial Studies, 41(3), 161–197."
+        apaCitation: "El-Mashad, S. E., El-Shabrawy, A. A., El-Iraqi, R. A., Ibrahim, S. M. A., & El-Shenawy, M. S. (2017). The relationship between sensory marketing and customer buying behavior: Evidence from international fast-food restaurant customers in Dakahlia Governorate. Egyptian Journal of Commercial Studies, 41(3), 161–197.",
+        apaCitationAr: "المشد، الشيماء الدسوقي، والشبراوي، أميرة علي، والعراقي، رحاب عادل، وإبراهيم، شادي محمد، والشنواني، مروة سعد. (2017). العلاقة بين التسويق الحسي والسلوك الشرائي للعميل بالتطبيق على عملاء مطاعم الوجبات السريعة العالمية بمحافظة الدقهلية. المجلة المصرية للدراسات التجارية، 41(3)، 161–197."
       },
       {
         id: "pub-journal-2016",
         authors: "Nagm, A. A. R., Obeid, A. Y. H., & Abdel Aziz, S. M.",
-        authorsAr: "نجم، عبد الحكيم أحمد ربيع، وعبيد، أحمد يحي حسين، وعبد العزيز، شادي محمد",
+        authorsAr: "نجم، عبد الحكيم أحمد ربيع، وعبيد، أحمد يحيى حسين، وعبد العزيز، شادي محمد",
         year: "2016",
         title: "The mediating role of attitude in the relationship between perceived utility and intention to accept mobile marketing: Evidence from mobile network customers in Dakahlia Governorate",
         titleAr: "توسيط الاتجاه في العلاقة بين المنفعة المدركة والنية لقبول التسويق عبر الهاتف المحمول: بالتطبيق على عملاء شركات المحمول في محافظة الدقهلية",
-        journal: "Egyptian Journal of Commercial Studies (المجلة المصرية للدراسات التجارية)",
+        journal: "Egyptian Journal of Commercial Studies",
+        journalAr: "المجلة المصرية للدراسات التجارية",
         volume: "40(2), 611–663",
-        apaCitation: "Nagm, A. A. R., Obeid, A. Y. H., & Abdel Aziz, S. M. (2016). The mediating role of attitude in the relationship between perceived utility and intention to accept mobile marketing: Evidence from mobile network customers in Dakahlia Governorate. Egyptian Journal of Commercial Studies, 40(2), 611–663."
+        apaCitation: "Nagm, A. A. R., Obeid, A. Y. H., & Abdel Aziz, S. M. (2016). The mediating role of attitude in the relationship between perceived utility and intention to accept mobile marketing: Evidence from mobile network customers in Dakahlia Governorate. Egyptian Journal of Commercial Studies, 40(2), 611–663.",
+        apaCitationAr: "نجم، عبد الحكيم أحمد ربيع، وعبيد، أحمد يحيى حسين، وعبد العزيز، شادي محمد. (2016). توسيط الاتجاه في العلاقة بين المنفعة المدركة والنية لقبول التسويق عبر الهاتف المحمول: بالتطبيق على عملاء شركات المحمول في محافظة الدقهلية. المجلة المصرية للدراسات التجارية، 40(2), 611–663."
       }
     ],
     conferenceResearch: [
@@ -431,9 +443,12 @@ const SiteData = {
         year: "2025",
         title: "The impact of social media marketing for technical education on employers' perceived image: A field study using the Information Adoption Model (IAM) in Damietta",
         titleAr: "أثر التسويق عبر وسائل التواصل الاجتماعي للتعليم الفني على الصورة الذهنية المدركة لدى أصحاب الأعمال: دراسة ميدانية في ضوء نموذج تبني المعلومات (IAM) بمحافظة دمياط",
-        conference: "Ninth International Conference of the Strategic Forum for Development and Social Peace, Cairo, Egypt (المؤتمر الدولي التاسع للمنتدى الاستراتيجي للتنمية والسلام الاجتماعي، القاهرة)",
-        date: "7 December 2025 / 7 ديسمبر 2025",
-        apaCitation: "Abdel Aziz, S. M. (2025). The impact of social media marketing for technical education on employers' perceived image: A field study using the Information Adoption Model (IAM) in Damietta. Ninth International Conference of the Strategic Forum for Development and Social Peace, Cairo, Egypt, 7 December 2025."
+        conference: "Ninth International Conference of the Strategic Forum for Development and Social Peace, Cairo, Egypt",
+        conferenceAr: "المؤتمر الدولي التاسع للمنتدى الاستراتيجي للتنمية والسلام الاجتماعي، القاهرة",
+        date: "7 December 2025",
+        dateAr: "7 ديسمبر 2025",
+        apaCitation: "Abdel Aziz, S. M. (2025). The impact of social media marketing for technical education on employers' perceived image: A field study using the Information Adoption Model (IAM) in Damietta. Ninth International Conference of the Strategic Forum for Development and Social Peace, Cairo, Egypt, 7 December 2025.",
+        apaCitationAr: "عبد العزيز، شادي محمد. (2025). أثر التسويق عبر وسائل التواصل الاجتماعي للتعليم الفني على الصورة الذهنية المدركة لدى أصحاب الأعمال: دراسة ميدانية في ضوء نموذج تبني المعلومات (IAM) بمحافظة دمياط. المؤتمر الدولي التاسع للمنتدى الاستراتيجي للتنمية والسلام الاجتماعي، القاهرة، 7 ديسمبر 2025."
       }
     ]
   },

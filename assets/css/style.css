@@ -2098,3 +2098,61 @@ html[dir="ltr"] .footer-heading::after { left: 0; }
   visibility: visible;
   transform: translateX(-50%) translateY(0);
 }
+
+/* ==========================================================================
+   Comprehensive Internationalization (LTR / English Typography & Layout)
+   ========================================================================== */
+html[dir="ltr"] body {
+  font-family: var(--font-en);
+  text-align: left;
+}
+html[dir="ltr"] h1,
+html[dir="ltr"] h2,
+html[dir="ltr"] h3,
+html[dir="ltr"] h4,
+html[dir="ltr"] .section-title,
+html[dir="ltr"] .hero-name {
+  font-family: var(--font-en);
+  letter-spacing: -0.015em;
+}
+html[dir="ltr"] .hero-text-content {
+  text-align: left;
+}
+html[dir="ltr"] .section-header {
+  text-align: left;
+}
+html[dir="ltr"] .section-header.text-center {
+  text-align: center;
+}
+html[dir="ltr"] .hero-cta-buttons,
+html[dir="ltr"] .hero-badge-wrap {
+  justify-content: flex-start;
+}
+html[dir="ltr"] .appointment-card,
+html[dir="ltr"] .expertise-card,
+html[dir="ltr"] .event-card-body,
+html[dir="ltr"] .media-card-body {
+  text-align: left;
+}
+html[dir="ltr"] .event-card-footer {
+  flex-direction: row;
+}
+html[dir="ltr"] .career-track-card,
+html[dir="ltr"] .platform-card {
+  text-align: left;
+}
+html[dir="ltr"] .modal-event-header {
+  text-align: left;
+}
+html[dir="ltr"] .contact-info-card,
+html[dir="ltr"] .contact-form-card {
+  text-align: left;
+}
+html[dir="ltr"] .footer-col {
+  text-align: left;
+}
+html[dir="ltr"] .footer-heading::after {
+  left: 0;
+  right: auto;
+}
+

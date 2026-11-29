@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    Dr. Shady Mohamed Abd El-Aziz Ibrahim - Official Academic & Executive Portal
    Robust Multilingual System & Core Application Engine
    ========================================================================== */
@@ -65,10 +65,10 @@ const App = {
         downloadArBtn: "تحميل النسخة العربية (PDF)",
         downloadExecPdf: "السيرة الذاتية الدولية التنفيذية (PDF)",
         downloadExecSub: "نسخة دولية باللغة الإنجليزية مع الصورة الرسمية",
-        downloadExecBtn: "تحميل السيرة التنفيذية (Executive CV)",
+        downloadExecBtn: "تحميل السيرة التنفيذية (PDF)",
         downloadAtsPdf: "السيرة الذاتية المتوافقة مع ATS (PDF)",
         downloadAtsSub: "معايير التوظيف الدولي الخالية من التنسيقات المعقدة",
-        downloadAtsBtn: "تحميل سيرة ATS (ATS-Friendly CV)",
+        downloadAtsBtn: "تحميل سيرة ATS (PDF)",
         academicTitle: "الخبرات الأكاديمية وضمان الجودة والاعتماد",
         academicSubtitle: "مسيرة تدريسية بالتعليم العالي منذ 2010، ودورات الجودة المعتمدة من الهيئة القومية (NAQAAE)",
         naqaaeTitle: "الدورات المعتمدة من الهيئة القومية لضمان جودة التعليم والاعتماد (NAQAAE)",
@@ -78,7 +78,7 @@ const App = {
         journalHeading: "الأبحاث المنشورة في المجلات العلمية المحكمة",
         confHeading: "أبحاث المؤتمرات العلمية الدولية",
         textbooksHeading: "المؤلفات الأكاديمية والمواد التعليمية الجامعية",
-        featuredBookBadge: "كتاب مميز للتطوير الذاتي والمهني | Featured Interactive Flipbook",
+        featuredBookBadge: "كتاب مميز للتطوير الذاتي والمهني",
         featuredBookTag: "إصدار تفاعلي متاح للقراءة أونلاين مجاناً",
         featuredBookTitle: "إدارة اللوجستيات وسلاسل الإمداد",
         featuredBookAuthor: "تأليف: د. شادي محمد عبد العزيز إبراهيم",
@@ -87,10 +87,10 @@ const App = {
         fbFeat2: "المشتريات وتخطيط المخزون ونماذج WMS/ERP",
         fbFeat3: "اللوجستيات الرقمية والذكاء الاصطناعي",
         fbFeat4: "دراسات حالة وتطبيقات للتطوير الذاتي",
-        readFlipbookBtn: "تصفح وقراءة الكتاب التفاعلي أونلاين (Heyzine Flipbook)",
+        readFlipbookBtn: "تصفح وقراءة الكتاب التفاعلي أونلاين",
         previewToggleBtn: "معاينة مباشرة داخل الصفحة",
         b3dTitle: "إدارة اللوجستيات وسلاسل الإمداد",
-        b3dSub: "Logistics & Supply Chain Management",
+        b3dSub: "إدارة اللوجستيات وسلاسل الإمداد",
         b3dAuthor: "د. شادي محمد عبد العزيز",
         b3dCta: "انقر للتصفح التفاعلي 📖",
         heroBtnCv: "استعراض السيرة الذاتية المعتمدة",
@@ -124,19 +124,31 @@ const App = {
         minuteSubtitle: "إضاءات إدارية ومهنية مكثفة لتبسيط مفاهيم الإدارة والقيادة وبيئات العمل الحديثة",
         learningTitle: "تعلم وطور مهاراتك | مركز التعلم والتطوير المهني",
         learningSubtitle: "منصات موثوقة ومسارات إرشادية لمساعدة الطلاب والشباب في بناء مستقبلهم المهني",
-        chooseTrackHeading: "اختر مسارك المهني (Choose Your Career Path)",
+        chooseTrackHeading: "اختر مسارك المهني والتطويري",
+        chooseTrackSubtitle: "انقر على أي مسار لاستعراض المهارات المطلوبة، خطة التعلم، والمنصات الموصى بها:",
+        learningPlatformsHeading: "منصات التعلم والتطوير العالمية المعتمدة",
+        learningPlatformsSubtitle: "روابط رسمية ومباشرة لأبرز المنصات التكنولوجية والأكاديمية والتسويقية:",
         contactTitle: "تواصل معي والتعاون الأكاديمي والمؤسسي",
-        contactSubtitle: "يسعدني التواصل لمناقشة فرص التعاون الأكاديمي، الاستشارات، البرامج التدريبية، والفعاليات"
+        contactSubtitle: "يسعدني التواصل لمناقشة فرص التعاون الأكاديمي، الاستشارات، البرامج التدريبية، والفعاليات",
+        latestActivitiesTitle: "المؤتمرات والفعاليات والأنشطة المؤرخة",
+        latestActivitiesSubtitle: "توثيق شامل للمحاضرات والمؤتمرات والجولات واللقاءات الرسمية المعتمدة",
+        flipbookReaderTitle: "📖 قارئ الكتاب التفاعلي المباشر:",
+        closePreviewBtn: "إغلاق المعاينة ✕"
       },
 
       filterLabels: {
         all: "جميع الفعاليات",
         allGallery: "جميع الصور",
-        "04": "أكاديمية هواوي",
+        "01": "المؤتمرات العلمية",
         "02": "المحاضرات العامة",
+        "03": "التدريب والاستشارات",
+        "04": "أكاديمية هواوي",
+        "05": "الأنشطة الأكاديمية",
         "06": "المبادرات الوطنية",
-        "05": "الأنشطة الجامعية",
-        "08": "التكريمات والجوائز"
+        "07": "الإعلام والصحافة",
+        "08": "الجوائز والتكريمات",
+        "10": "ريادة الأعمال",
+        "12": "الأنشطة الطلابية"
       },
 
       contact: {
@@ -157,16 +169,19 @@ const App = {
       },
 
       footer: {
+        name: "د. شادي محمد عبد العزيز إبراهيم",
         desc: "الموقع الشخصي والأكاديمي الرسمي للدكتور شادي محمد عبد العزيز إبراهيم. مدرس إدارة الأعمال، استشاري تطوير الأعمال الرقمية، والمدير التنفيذي لأكاديمية هواوي بمعهد راية.",
+        motto: "المعرفة والقيادة والابتكار",
         quickLinks: "روابط سريعة",
         academicLinks: "الأكاديميا والبحث",
-        copyright: "جميع الحقوق محفوظة © د. شادي محمد عبد العزيز إبراهيم.",
-        privacyNote: "مخصص للنشر الأكاديمي والمهني العام.",
         contactHeading: "التواصل السريع",
         phonePrefix: "الهاتف المباشر:",
         emailPrefix: "البريد الإلكتروني:",
-        locationText: "المقر: دمياط الجديدة، جمهورية مصر العربية",
-        whatsappBtn: "محادثة واتساب"
+        locationText: "المقر: دمياط الجديدة، مصر",
+        whatsappBtn: "واتساب",
+        facebookBtn: "فيسبوك",
+        copyright: "جميع الحقوق محفوظة © د. شادي محمد عبد العزيز إبراهيم.",
+        privacyNote: "مخصص للنشر الأكاديمي والمهني العام."
       }
     },
 
@@ -282,18 +297,30 @@ const App = {
         learningTitle: "Learn & Grow | Career Development Hub",
         learningSubtitle: "Trusted educational platforms and structured career pathways helping students shape their professional future",
         chooseTrackHeading: "Choose Your Career Pathway",
+        chooseTrackSubtitle: "Click any track to explore required skills, learning roadmap, and recommended platforms:",
+        learningPlatformsHeading: "Verified Global Learning & Skill-Building Platforms",
+        learningPlatformsSubtitle: "Official direct portals to leading tech, business, and academic learning platforms:",
         contactTitle: "Contact & Institutional Collaboration",
-        contactSubtitle: "Open for executive consulting, university teaching partnerships, training programs, and keynote speaking"
+        contactSubtitle: "Open for executive consulting, university teaching partnerships, training programs, and keynote speaking",
+        latestActivitiesTitle: "Documented Conferences, Keynotes & Events",
+        latestActivitiesSubtitle: "Comprehensive timeline archive of certified keynote lectures, conferences, and institutional meetings",
+        flipbookReaderTitle: "📖 Direct Interactive Book Reader (Embedded Flipbook):",
+        closePreviewBtn: "Close Preview ✕"
       },
 
       filterLabels: {
         all: "All Events",
         allGallery: "All Photos",
+        "01": "Academic Conferences",
+        "02": "Public Speaking & Lectures",
+        "03": "Training & Consulting",
         "04": "Huawei ICT Academy",
-        "02": "Keynotes & Public Lectures",
-        "06": "National & Community Initiatives",
-        "05": "University Student Activities",
-        "08": "Honors & Official Awards"
+        "05": "Academic Teaching & Activities",
+        "06": "National & Youth Initiatives",
+        "07": "Media & Press Coverage",
+        "08": "Honors & Official Awards",
+        "10": "Digital Entrepreneurship",
+        "12": "Student Activities"
       },
 
       contact: {
@@ -314,16 +341,19 @@ const App = {
       },
 
       footer: {
+        name: "Dr. Shady Mohamed Abd El-Aziz Ibrahim",
         desc: "Official academic and executive personal website of Dr. Shady Mohamed Abd El-Aziz Ibrahim. Lecturer in Business Administration, Digital Business Consultant, and Executive Director of Huawei ICT Academy.",
+        motto: "Knowledge, Leadership & Innovation",
         quickLinks: "Quick Navigation",
         academicLinks: "Academics & Research",
-        copyright: "All Rights Reserved © Dr. Shady Mohamed Abd El-Aziz Ibrahim.",
-        privacyNote: "Published for public academic and executive correspondence.",
         contactHeading: "Direct Contact",
         phonePrefix: "Direct Phone:",
         emailPrefix: "Email Address:",
         locationText: "Location: New Damietta, Egypt",
-        whatsappBtn: "WhatsApp Chat"
+        whatsappBtn: "WhatsApp",
+        facebookBtn: "Facebook",
+        copyright: "All Rights Reserved © Dr. Shady Mohamed Abd El-Aziz Ibrahim.",
+        privacyNote: "Published for public academic and executive correspondence."
       }
     }
   },
@@ -357,9 +387,42 @@ const App = {
 
   applyLanguageAttrs() {
     const html = document.documentElement;
-    html.lang = this.currentLang;
-    html.dir = this.currentLang === 'ar' ? 'rtl' : 'ltr';
-    document.title = this.translations[this.currentLang].siteTitle;
+    const lang = this.currentLang;
+    const isAr = lang === 'ar';
+    html.lang = lang;
+    html.dir = isAr ? 'rtl' : 'ltr';
+    document.title = this.translations[lang].siteTitle;
+
+    // Localize Meta Description & Open Graph Tags for SEO
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) {
+      metaDesc.content = isAr 
+        ? "الموقع الأكاديمي والتنفيذي الرسمي للدكتور شادي محمد عبد العزيز إبراهيم. مدرس إدارة الأعمال، استشاري تطوير الأعمال الرقمية، والمدير التنفيذي لأكاديمية هواوي بمعهد راية."
+        : "Official academic and executive portal of Dr. Shady Mohamed Abd El-Aziz Ibrahim. Lecturer in Business Administration, Digital Business Consultant, and Executive Director of Huawei ICT Academy.";
+    }
+
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.content = this.translations[lang].siteTitle;
+
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) {
+      ogDesc.content = isAr
+        ? "أكاديمي وباحث في إدارة الأعمال | مستشار تطوير الأعمال الرقمية | مدرب مؤسسي | قيادي أكاديمي وتكنولوجي"
+        : "Business Administration Lecturer | Digital Business Consultant | Corporate Trainer | Academic & Technology Leadership";
+    }
+
+    const twTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twTitle) twTitle.content = this.translations[lang].siteTitle;
+
+    const twDesc = document.querySelector('meta[name="twitter:description"]');
+    if (twDesc) ogDesc.content = ogDesc ? ogDesc.content : '';
+
+    // Update Language Toggle Button Tooltip & Accessibility
+    const langToggleBtn = document.getElementById('lang-toggle-btn');
+    if (langToggleBtn) {
+      langToggleBtn.title = isAr ? "Switch to English" : "التحويل إلى اللغة العربية";
+      langToggleBtn.setAttribute('aria-label', isAr ? "Switch to English" : "التحويل إلى اللغة العربية");
+    }
   },
 
   setupEventListeners() {
@@ -426,14 +489,9 @@ const App = {
     const isAr = this.currentLang === 'ar';
 
     // Monogram & Brand
-    const monogramEl = document.querySelector('.monogram');
-    if (monogramEl) monogramEl.textContent = t.monogram;
-
-    const brandNameEl = document.querySelector('.brand-name');
-    if (brandNameEl) brandNameEl.textContent = t.brandName;
-
-    const brandSubEl = document.querySelector('.brand-subtitle');
-    if (brandSubEl) brandSubEl.textContent = t.brandSub;
+    document.querySelectorAll('.monogram').forEach(el => el.textContent = t.monogram);
+    document.querySelectorAll('.brand-name').forEach(el => el.textContent = t.brandName);
+    document.querySelectorAll('.brand-subtitle').forEach(el => el.textContent = t.brandSub);
 
     // Language switch button label
     // When currentLang is 'ar', show 'English'. When 'en', show 'العربية'
@@ -485,6 +543,16 @@ const App = {
     for (const [key, text] of Object.entries(t.footer)) {
       document.querySelectorAll(`[data-footer-txt="${key}"]`).forEach(el => el.textContent = text);
     }
+
+    // Dynamic Form Placeholders & Labels
+    const nameInput = document.getElementById('contact-name');
+    if (nameInput) nameInput.placeholder = isAr ? 'أدخل اسمك الكريم' : 'Enter your full name';
+
+    const orgInput = document.getElementById('contact-org');
+    if (orgInput) orgInput.placeholder = isAr ? 'اسم جامعتك أو مؤسستك' : 'Your university or organization';
+
+    const msgInput = document.getElementById('contact-message');
+    if (msgInput) msgInput.placeholder = isAr ? 'اكتب تفاصيل طلبك أو رسالتك هنا...' : 'Write your detailed message or inquiry here...';
   },
 
   renderAboutVision() {
@@ -688,36 +756,43 @@ const App = {
     `;
 
     if (inPressCont) {
-      inPressCont.innerHTML = SiteData.publications.inPress.map(p => `
-        <div class="pub-item">
-          <span class="pub-inpress-badge">${p.status[lang]}</span>
-          <p class="pub-citation">${p.apaCitation}</p>
-          <p class="pub-arabic-note">${p.titleAr}</p>
-          ${copyBtnHTML(p.apaCitation)}
-        </div>
-      `).join('');
+      inPressCont.innerHTML = SiteData.publications.inPress.map(p => {
+        const citation = lang === 'ar' ? (p.apaCitationAr || p.apaCitation) : p.apaCitation;
+        return `
+          <div class="pub-item">
+            <span class="pub-inpress-badge">${p.status[lang]}</span>
+            <p class="pub-citation">${citation}</p>
+            ${copyBtnHTML(citation)}
+          </div>
+        `;
+      }).join('');
     }
 
     if (journalCont) {
-      journalCont.innerHTML = SiteData.publications.journalArticles.map(p => `
-        <div class="pub-item">
-          <span class="badge" style="margin-bottom:0.5rem;">${p.year}</span>
-          <p class="pub-citation">${p.apaCitation}</p>
-          <p class="pub-arabic-note">${p.titleAr}</p>
-          ${copyBtnHTML(p.apaCitation)}
-        </div>
-      `).join('');
+      journalCont.innerHTML = SiteData.publications.journalArticles.map(p => {
+        const citation = lang === 'ar' ? (p.apaCitationAr || p.apaCitation) : p.apaCitation;
+        return `
+          <div class="pub-item">
+            <span class="badge" style="margin-bottom:0.5rem;">${p.year}</span>
+            <p class="pub-citation">${citation}</p>
+            ${copyBtnHTML(citation)}
+          </div>
+        `;
+      }).join('');
     }
 
     if (confCont) {
-      confCont.innerHTML = SiteData.publications.conferenceResearch.map(p => `
-        <div class="pub-item">
-          <span class="badge" style="margin-bottom:0.5rem; background:#FEF3C7; color:#92400E;">${p.date}</span>
-          <p class="pub-citation">${p.apaCitation}</p>
-          <p class="pub-arabic-note">${p.titleAr}</p>
-          ${copyBtnHTML(p.apaCitation)}
-        </div>
-      `).join('');
+      confCont.innerHTML = SiteData.publications.conferenceResearch.map(p => {
+        const citation = lang === 'ar' ? (p.apaCitationAr || p.apaCitation) : p.apaCitation;
+        const dateStr = lang === 'ar' ? (p.dateAr || '7 ديسمبر 2025') : (p.date || '7 December 2025');
+        return `
+          <div class="pub-item">
+            <span class="badge" style="margin-bottom:0.5rem; background:#FEF3C7; color:#92400E;">${dateStr}</span>
+            <p class="pub-citation">${citation}</p>
+            ${copyBtnHTML(citation)}
+          </div>
+        `;
+      }).join('');
     }
   },
 
@@ -931,7 +1006,7 @@ const App = {
         </div>
         <div class="event-card-body">
           <span class="badge" style="background: rgba(16, 38, 62, 0.08); color: var(--navy-deep); font-size: 0.72rem; margin-bottom: 0.5rem;">
-            ${ev.categoryName}
+            ${this.translations[lang] && this.translations[lang].filterLabels && this.translations[lang].filterLabels[ev.categoryKey] ? this.translations[lang].filterLabels[ev.categoryKey] : ev.categoryName}
           </span>
           <h3 class="event-card-title" onclick="App.openEventModal('${ev.id}')">
             ${ev.title[lang]}
@@ -957,10 +1032,23 @@ const App = {
     const modal = document.getElementById('event-modal');
     const modalBody = document.getElementById('event-modal-body');
     const lang = this.currentLang;
+    const catBadge = this.translations[lang] && this.translations[lang].filterLabels && this.translations[lang].filterLabels[ev.categoryKey] ? this.translations[lang].filterLabels[ev.categoryKey] : ev.categoryName;
+
+    const locText = lang === 'en' 
+      ? (ev.location.includes('القاهرة') ? 'Cairo, Egypt' : (ev.location.includes('دمياط') ? 'New Damietta, Egypt' : (ev.location.includes('السنبلاوين') ? 'El Senbellawein, Dakahlia, Egypt' : 'Egypt')))
+      : ev.location;
+
+    const orgText = lang === 'en'
+      ? (ev.organizer.includes('التحكيم') ? 'Arab Arbitration Court & Ministry of Youth and Sports' : (ev.organizer.includes('هواوي') ? 'Huawei ICT Academy' : (ev.organizer.includes('الدلتا') ? 'Delta University for Science & Technology (IMA Chapter)' : (ev.organizer.includes('إبداع') ? 'Ebda3 360 National Initiative' : (ev.organizer.includes('الهيئة القومية') ? 'National Authority for Quality Assurance and Accreditation (NAQAAE)' : 'Raya Higher Institute for Management & Information Technology')))))
+      : ev.organizer;
+
+    const partText = lang === 'en'
+      ? 'Distinguished academic leaders, institutional experts, university professors, and participating students.'
+      : (ev.participatingFigures || ev.participatingEntities || 'قيادات أكاديمية وتنفيذية ونخبة من الخبراء والطلاب المشاركين');
 
     modalBody.innerHTML = `
       <div class="modal-event-header">
-        <span class="badge" style="background: rgba(184, 154, 96, 0.2); color: var(--gold-dark); margin-bottom: 0.5rem;">${ev.date} | ${ev.categoryName}</span>
+        <span class="badge" style="background: rgba(184, 154, 96, 0.2); color: var(--gold-dark); margin-bottom: 0.5rem;">${ev.date} | ${catBadge}</span>
         <h2 style="font-size: 1.5rem; color: var(--navy-deep); margin-bottom: 1rem; line-height: 1.4;">${ev.title[lang]}</h2>
       </div>
 
@@ -973,9 +1061,9 @@ const App = {
       </div>
 
       <div style="background: var(--gray-bg); padding: 1.25rem; border-radius: var(--radius-sm); margin-bottom: 1.5rem; font-size: 0.9rem;">
-        <div style="margin-bottom: 0.4rem;"><strong>${lang === 'ar' ? 'الموقع:' : 'Location:'}</strong> ${ev.location}</div>
-        <div style="margin-bottom: 0.4rem;"><strong>${lang === 'ar' ? 'الجهة المنظمة:' : 'Organizer:'}</strong> ${ev.organizer}</div>
-        <div><strong>${lang === 'ar' ? 'الشخصيات والجهات المشاركة:' : 'Participants:'}</strong> ${ev.participatingFigures || ev.participatingEntities}</div>
+        <div style="margin-bottom: 0.4rem;"><strong>${lang === 'ar' ? 'الموقع:' : 'Location:'}</strong> ${locText}</div>
+        <div style="margin-bottom: 0.4rem;"><strong>${lang === 'ar' ? 'الجهة المنظمة:' : 'Organizer:'}</strong> ${orgText}</div>
+        <div><strong>${lang === 'ar' ? 'الشخصيات والجهات المشاركة:' : 'Participants:'}</strong> ${partText}</div>
       </div>
 
       ${ev.photos && ev.photos.length > 0 ? `
@@ -1202,20 +1290,27 @@ const App = {
     const f = (this.translations[lang] && this.translations[lang].filterLabels) ? this.translations[lang].filterLabels : {};
 
     // Gallery filter buttons
-    const gButtons = document.querySelectorAll('.gallery-filter-btn');
-    const gKeys = ['all', '04', '02', '06', '05', '08'];
-    gButtons.forEach((btn, idx) => {
-      const k = gKeys[idx];
-      if (k === 'all') btn.textContent = f.allGallery;
-      else if (f[k]) btn.textContent = f[k];
+    document.querySelectorAll('.gallery-filter-btn').forEach(btn => {
+      const onclickAttr = btn.getAttribute('onclick') || '';
+      const m = onclickAttr.match(/'([^']+)'/);
+      const k = m ? m[1] : null;
+      if (k === 'all') {
+        btn.textContent = f.allGallery || (lang === 'ar' ? 'جميع الصور' : 'All Photos');
+      } else if (k && f[k]) {
+        btn.textContent = f[k];
+      }
     });
 
     // Event filter buttons
-    const eButtons = document.querySelectorAll('.events-filter-btn');
-    eButtons.forEach((btn, idx) => {
-      const k = gKeys[idx];
-      if (k === 'all') btn.textContent = f.all;
-      else if (f[k]) btn.textContent = f[k];
+    document.querySelectorAll('.events-filter-btn').forEach(btn => {
+      const onclickAttr = btn.getAttribute('onclick') || '';
+      const m = onclickAttr.match(/'([^']+)'/);
+      const k = m ? m[1] : null;
+      if (k === 'all') {
+        btn.textContent = f.all || (lang === 'ar' ? 'الكل' : 'All Events');
+      } else if (k && f[k]) {
+        btn.textContent = f[k];
+      }
     });
 
     // Search placeholder
